@@ -1,0 +1,497 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+$primary-font: "DM Sans", sans-serif;
+$primary-white: #FFF;
+$primary-color: #43c3D1;
+$primary-black: #061123;
+$secondary-color:#0284FF;
+$tertiary-color:#2F4858;
+
+body{
+    font-family: $primary-font;
+    font-size: 1em;
+    color: $primary-black;
+    font-weight: 500;
+}
+
+h1{
+    font-size: 2.5em;
+}
+
+h2{
+    font-size: 2em;
+}
+
+h3{
+    font-size: 1.3em;
+}
+
+h4{
+    font-size: 1em;
+}
+
+a{
+    text-decoration: none;
+    color: $primary-black;
+    &::hover{
+        color: $primary-color;
+    }
+}
+
+.primary-text{
+    color: $primary-color ;
+}
+
+.secondary-text{
+    color: $secondary-color ;
+}
+
+
+ul{
+    padding-left: 0;
+    li{
+        list-style: none;
+    }
+}
+
+.container{
+    max-width: 1540px;
+}
+
+.btn{
+    &.btn-size{
+        background-color: rgba($primary-black, 0.03);
+        border-color: rgba($primary-black, 0.05);
+        padding: 7px 15px;
+        &.active{
+            border-color:  rgba($primary-black, 0.20);;
+        }
+        &:hover{
+            border-color:  rgba($primary-black, 0.20);;
+            color: $primary-black;
+        }
+    }
+    &.btn-primary{
+        background-color: $primary-color;
+        border-color: $primary-color;
+        padding: 7px 25px;
+        &:hover{
+            background-color: $primary-black;
+            border-color: $primary-black;
+            color: $primary-white;
+        }
+    }
+
+    &.btn-secondary{
+        background-color: $primary-black;
+        border-color: $primary-black;
+        color: $primary-white;
+        padding: 7px 25px;
+        &:hover{
+            background-color: $primary-color;
+            border-color: $primary-color;
+            color: $primary-white;
+        }
+    }
+}
+ header{
+    .nav-link
+    {
+        font-size: 1.2em;
+        font-weight: 500;
+        color: $primary-black;
+    }
+    .navbar-expand-lg{
+        .navbar-nav{
+            .nav-link{
+                padding: 10px 15px;
+                font-size: 1.2em;
+                font-weight: 500;
+                color: $primary-black
+            }
+        }
+    }
+ } 
+footer{
+    background-color: $tertiary-color;
+    h2{
+        font-size: 1.5em;
+    }
+    ul{
+        li{
+            margin-bottom: 10px;
+            a{
+                font-size: 1.2em;
+                color:$primary-white;
+            }
+        }
+    }
+    .spotlight{
+    border-top: 1px solid rgba($primary-white, 0.2);
+    border-bottom: 1px solid rgba($primary-white, 0.2);
+    }
+}
+.section-1 {
+  .swiper {
+    width: 100%;
+
+    .swiper-wrapper {
+      .swiper-slide {
+        height: 750px;
+
+        .content {
+          width: 100%;
+          height: 100%;
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+        }
+      }
+    }
+  }
+}
+
+
+.product{
+
+    .card-img{
+    overflow: hidden;
+    border-radius: 10px;
+        img{
+            border-radius: 10px;
+            transition: all 0.3s ease-out;
+        }
+
+    }
+    &:hover
+    {
+        img{
+            scale: 1.2;
+        }
+    }
+    .card-body{
+        padding: 0px;
+        a{
+            font-size: 1.2em;
+            &:hover{
+                color: $primary-color;
+            }
+        }
+    }
+    .price
+    {
+        font-size: 1.2em;
+        padding-bottom: 20px;
+        span{
+            color: rgba($primary-black, 0.5);
+        }
+    }
+}
+
+.login{
+    width: 450px;
+}
+
+@media (min-width: 200px) and (max-width: 768px)
+{
+    .section-1{
+        .swiper{
+            .swiper-wrapper{
+                .swiper-slide{
+                    height:400px;
+                }
+            }
+        }
+    }
+}
+.product-detail{
+    .mySwiper{
+        .swiper-slide{
+            height: auto !important;
+        }
+    }
+
+    .price{
+        font-weight: bold;
+        span{
+            color: rgba($color: $primary-black, $alpha: 0.50);
+        }
+    }
+}
+
+.sidebar{
+    ul{
+        li{
+            border-bottom: 1px solid rgba(6,17,35,0.2);
+            margin-bottom: 2px;
+            a{
+               display: block;
+               padding: 10px 10px;
+                color: $primary-black;
+                &:hover{
+                    color: $primary-color;
+                }
+            }
+        }
+    }
+}
+
+.cart-bucket{
+    position:relative;
+    span{
+        position: absolute;
+        background-color: #f97316;
+        color: #fff;
+        display: inline-block;
+        width: 20px;
+        height:20px;
+        border-radius:10px;
+        top:-5px;
+        right:-13px;
+        font-size:12px;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   STYLES FOR ABOUT PAGE
+   ========================================= */
+
+.about-page {
+    // Tinh chỉnh tiêu đề trang
+    .about-hero {
+        .title {
+            color: $primary-black;
+            position: relative;
+            display: inline-block;
+            
+            &::after {
+                content: '';
+                display: block;
+                width: 60px;
+                height: 3px;
+                background-color: $primary-color;
+                margin: 10px auto 0;
+                border-radius: 2px;
+            }
+        }
+        .subtitle {
+            font-size: 1.2em; // Tăng nhẹ size chữ giới thiệu
+            line-height: 1.6;
+        }
+    }
+
+    // Phần hình ảnh câu chuyện (Story Image)
+    .story-image-wrapper {
+        // Đảm bảo ảnh luôn nằm giữa trong khung wrapper của nó
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+        
+        &:hover {
+            transform: translateY(-5px);
+        }
+    }
+
+    .story-content {
+        p {
+            font-size: 1.1em; // Chữ nội dung to hơn một chút cho dễ đọc
+        }
+    }
+
+    .team-member {
+        background-color: transparent;
+        transition: all 0.3s ease;
+
+        // Ảnh thành viên - ĐÃ CHỈNH SỬA KÍCH THƯỚC NHỎ LẠI NHƯ CARD
+        .member-img {
+            position: relative;
+            background-color: #f3f4f6;
+            // Đặt kích thước cố định nhỏ hơn cho khung ảnh, ví dụ 150x150px
+            width: 150px;  
+            height: 150px; 
+            margin: 0 auto 1.25rem; // Căn giữa và giữ khoảng cách dưới (mb-5)
+            border-radius: 10px; // Bo góc
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); // Hiệu ứng bóng đổ nhẹ
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover; // Đảm bảo ảnh lấp đầy khung mà không bị méo
+                object-position: top center;
+                transition: transform 0.5s ease;
+                border-radius: 10px; // Bo góc cho ảnh
+            }
+        }
+
+        // Tên thành viên
+        h4 {
+            color: $primary-black;
+            transition: color 0.3s;
+            font-size: 1.25rem !important; // Giảm nhẹ size chữ tên cho cân đối với ảnh nhỏ (tương đương text-xl)
+            margin-bottom: 0.5rem;
+        }
+
+        // Vai trò
+        p {
+            font-size: 1rem !important; // Giảm nhẹ size chữ vai trò
+            color: $primary-color;
+            margin-top: 0;
+        }
+
+        // Hiệu ứng Hover
+        &:hover {
+            .member-img {
+                img {
+                    transform: scale(1.1); 
+                }
+            }
+            
+            h4 {
+                color: $primary-color; 
+            }
+        }
+    }
+}
+
+/* =========================================
+   CONTACT PAGE - TOÀN BỘ STYLES SCSS
+   ========================================= */
+
+.contact-page {
+  /* ==================== HEADER ==================== */
+  .contact-hero {
+    .title {
+      color: $primary-black; // hoặc #000 nếu chưa có biến
+      position: relative;
+      display: inline-block;
+      font-size: 2.5rem; // 40px
+
+      @media (min-width: 768px) {
+        font-size: 3.125rem; // 50px
+      }
+
+      /* Gạch chân dưới tiêu đề */
+      &::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: -24px;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background-color: $primary-color; // màu teal chính của brand
+        border-radius: 2px;
+      }
+    }
+
+    .subtitle {
+      font-size: 1.125rem; // 18px
+      line-height: 1.7;
+      margin-top: 2rem;
+    }
+  }
+
+  /* ==================== ICON BOX CHUNG ==================== */
+  // Áp dụng cho tất cả icon (địa chỉ, hotline, email, đồng hồ)
+  .icon-box {
+    width: 40px;
+    height: 40px;
+    background-color: rgba($primary-color, 0.08); // tương đương teal-50
+    border-radius: 8px; // rounded-lg, vuông mềm mại
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $primary-color;
+    flex-shrink: 0;
+    transition: background-color 0.4s ease, color 0.4s ease, transform 0.4s ease;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  /* ==================== HIỆU ỨNG HOVER ICON ==================== */
+  // Hover cho 3 mục thông tin liên hệ
+  .info-item:hover {
+    .icon-box {
+      background-color: $primary-color;
+      color: #ffffff;
+      transform: rotateY(180deg);
+    }
+  }
+
+  // Hover cho icon đồng hồ trong phần Giờ mở cửa (nếu muốn có hiệu ứng)
+  .working-hours:hover {
+    .icon-box {
+      background-color: $primary-color;
+      color: #ffffff;
+      transform: rotateY(180deg);
+    }
+  }
+
+  /* ==================== BOX GIỜ LÀM VIỆC ==================== */
+  .working-hours {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+
+  /* ==================== BẢN ĐỒ GOOGLE MAPS ==================== */
+  .map-column {
+    // aspect-square đã xử lý hình vuông ở JSX (Tailwind)
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+
+    iframe {
+      filter: grayscale(20%);
+      transition: filter 0.6s ease;
+    }
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+      iframe {
+        filter: grayscale(0%);
+      }
+    }
+  }
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+  .contact-page {
+    .grid {
+      gap: 3rem;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-page {
+    .contact-hero {
+      .title {
+        font-size: 2.25rem; // 36px trên mobile
+      }
+    }
+
+    // Thu nhỏ icon một chút trên mobile cho gọn
+    .icon-box {
+      width: 36px !important;
+      height: 36px !important;
+
+      svg {
+        width: 20px !important;
+        height: 20px !important;
+      }
+    }
+
+    // Khoảng cách giữa icon và text
+    .info-item,
+    .working-hours h3 {
+      gap: 1rem !important;
+    }
+  }
+}
